@@ -1,0 +1,25 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Python caches/build
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Runtime artifacts
+code/faiss/vector_index_faiss/
+code/graph/reports/
+code/graph/**/reports/
+code/graph/agent/ai_output_graph/
+
+# Local service data
+volumes/
+
+# OS/editor
+.DS_Store

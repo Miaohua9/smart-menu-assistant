@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+# Keep shell scripts executable-friendly and LF normalized
+*.sh text eol=lf
+
+# Treat notebooks as text (JSON) for readable diffs
+*.ipynb text

@@ -1,0 +1,37 @@
+{
+  "llm": {
+    "provider": "deepseek",
+    "api_key": "<YOUR_DEEPSEEK_API_KEY>",
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "max_retries": 3,
+    "timeout": 30
+  },
+  "processing": {
+    "batch_size": 9999,
+    "delay_between_requests": 1,
+    "max_concurrent_requests": 5,
+    "resume": false
+  },
+  "input": {
+    "recipe_dir": "../../../data/faiss/cook/dishes_normalized",
+    "heuristics_path": "./heuristics_graph.json"
+  },
+  "output": {
+    "format": "neo4j",
+    "directory": "./ai_output_graph",
+    "include_nutrition": false,
+    "include_tags": true,
+    "available_formats": ["csv", "neo4j", "rf2"]
+  },
+  "categories": {
+    "Appetizers": "710000000",
+    "Breakfast": "720000000",
+    "Desserts": "730000000",
+    "Drinks": "740000000",
+    "Entrees": "750000000",
+    "Sides": "760000000",
+    "Sauces": "770000000",
+    "Snacks": "780000000"
+  }
+}
