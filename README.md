@@ -1,10 +1,8 @@
 # Smart Menu Assistant
 
-Smart Menu Assistant is a recipe-focused RAG project with two implementations over the same recipe corpus:
+## Motivation
 
-- `code/faiss/`: baseline FAISS retrieval pipeline.
-- `code/graph/`: GraphRAG pipeline using Neo4j + Milvus + routing.
-
+When cooking at home, people often do not know what to cook or how to combine the ingredients they have. For example, they may ask: How can I make street corn? What can I cook with onion and broccoli? Is there a simple and quick meal I can prepare? Can you recommend something healthy while I am trying to lose weight? Some of these questions are simple and direct, while others are more complex and involve relationships between ingredients, dishes, preferences, and goals. Helping users get accurate and useful answers to these kinds of questions is an important problem. This project was created to make that experience easier by providing clear, practical, and personalized meal suggestions, so choosing what to cook feels less confusing and more convenient.
 
 ## Dataset
 
